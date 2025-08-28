@@ -1,0 +1,116 @@
+                   
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #182a54;
+    font-family: 'Segoe UI', 'Sigmar One', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.container {
+    display: flex;
+    gap: 48px;
+    padding: 40px 30px;
+    margin: auto;
+}
+
+
+
+h3 {
+    font-family: "Sigmar One", sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+
+
+#home-score, #guest-score {
+    font-size: 72px;
+    font-weight: bold;
+    margin: 20px 0;
+    border-radius: 8px;
+    background: #11162a;
+    color: #ff4e50;
+    text-align: center;
+    padding: 32px 0;
+    font-family: 'Orbitron', 'Courier New', monospace;
+    letter-spacing: 8px;
+    border: 2px solid #3a4a7c;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+
+
+
+#home-1, #guest-1, #home-2, #guest-2, #home-3, #guest-3 {
+    background: #182a54;
+    color: #fff;
+    border: 2px solid #3a4a7c;
+    border-radius: 8px;
+    padding: 14px 32px;
+    margin: 8px 4px;
+    font-family: "Sigmar One", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.2s, border 0.2s;
+}
+
+#home-1:hover, #guest-1:hover, #home-2:hover, #guest-2:hover, #home-3:hover, #guest-3:hover {
+    background: #223a6d;
+    border-color: #ff4e50;
+}
+
+.scoreboard-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 240px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+        gap: 24px;
+        padding: 20px 10px;
+    }
+    .scoreboard-section {
+        min-width: unset;
+        padding: 20px 10px;
+    }
+    #home-score, #guest-score {
+        font-size: 40px;
+        padding: 12px 0;
+    }
+    h3 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+        gap: 24px;
+        padding: 20px 10px;
+    }
+    .scoreboard-section {
+        min-width: unset;
+        padding: 20px 10px;
+    }
+    #home-score, #guest-score {
+        font-size: 40px;
+        padding: 12px 0;
+    }
+    h3 {
+        font-size: 1.3rem;
+    }
+}
+
